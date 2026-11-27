@@ -1,0 +1,6 @@
+{
+  "name": "ScamShield Voice – Your Personal Digital Safety Assistant",
+  "description": "A mobile-friendly digital safety assistant that helps elderly people, rural communities, and first-time digital payment users check suspicious messages and calls using voice or text.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
